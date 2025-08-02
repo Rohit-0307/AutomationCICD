@@ -1,15 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="selenium.TestComponents.Listener"/>
-  </listeners>
+  <test thread-count="5" parallel="tests" name="Test2(failed)">
+    <classes>
+      <class name="testing.SeleniumTest">
+        <methods>
+          <include name="orderHistory"/>
+          <include name="ShoppingCart" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="launchApp"/>
+        </methods>
+      </class> <!-- testing.SeleniumTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
   <test thread-count="5" parallel="tests" name="Test1(failed)">
     <classes>
       <class name="testing.ErrorValidationsTest">
         <methods>
+          <include name="productValidations"/>
           <include name="tearDown"/>
-          <include name="loginErrorValidations"/>
           <include name="launchApp"/>
         </methods>
       </class> <!-- testing.ErrorValidationsTest -->

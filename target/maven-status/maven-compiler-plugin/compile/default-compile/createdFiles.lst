@@ -1,0 +1,7 @@
+selenium\pageObjects\LandingPage.class
+selenium\pageObjects\Cart.class
+selenium\abstractComponents\AbstractComponents.class
+selenium\pageObjects\Checkout.class
+selenium\pageObjects\ProductCatalogue.class
+selenium\pageObjects\Order.class
+selenium\resources\ExtentReporterNg.class

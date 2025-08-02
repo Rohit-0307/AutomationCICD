@@ -5,17 +5,13 @@ package testing;
 import selenium.TestComponents.BaseTest;
 import selenium.pageObjects.Cart;
 import selenium.pageObjects.ProductCatalogue;
-
 import java.util.List;
-
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
-import org.testng.IRetryAnalyzer;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
-import com.sun.net.httpserver.Authenticator.Retry;
-
-
+@Listeners(selenium.TestComponents.Listener.class)
 public class ErrorValidationsTest extends BaseTest {
 	
 	@Test(groups= {"ErrorHandling"},retryAnalyzer=selenium.TestComponents.Retry.class)
