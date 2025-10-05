@@ -1,187 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="1" failed="2" skipped="1">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-02T17:18:13 IST" name="Suite" finished-at="2025-08-02T17:22:53 IST" duration-ms="279985">
+  <suite started-at="2025-10-05T01:48:36 IST" name="Default suite" finished-at="2025-10-05T01:50:01 IST" duration-ms="85017">
     <groups>
-      <group name="ErrorHandling">
-        <method signature="ErrorValidationsTest.loginErrorValidations()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" name="loginErrorValidations" class="testing.ErrorValidationsTest"/>
-      </group> <!-- ErrorHandling -->
-      <group name="Regression">
-        <method signature="SeleniumTest.ShoppingCart(java.util.HashMap)[pri:0, instance:testing.SeleniumTest@576f63f6]" name="ShoppingCart" class="testing.SeleniumTest"/>
-      </group> <!-- Regression -->
     </groups>
-    <test started-at="2025-08-02T17:18:13 IST" name="Test2" finished-at="2025-08-02T17:21:07 IST" duration-ms="173492">
-      <class name="testing.SeleniumTest">
-        <test-method is-config="true" signature="launchApp()[pri:0, instance:testing.SeleniumTest@576f63f6]" started-at="2025-08-02T17:18:14 IST" name="launchApp" finished-at="2025-08-02T17:20:22 IST" duration-ms="128684" status="PASS">
+    <test started-at="2025-10-05T01:48:36 IST" name="Default test" finished-at="2025-10-05T01:50:01 IST" duration-ms="85017">
+      <class name="test.EndToEndTest">
+        <test-method is-config="true" signature="goToShoppingPage()[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:48:36 IST" name="goToShoppingPage" finished-at="2025-10-05T01:48:58 IST" duration-ms="21973" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchApp -->
-        <test-method signature="ShoppingCart(java.util.HashMap)[pri:0, instance:testing.SeleniumTest@576f63f6]" started-at="2025-08-02T17:20:22 IST" name="ShoppingCart" data-provider="getData" finished-at="2025-08-02T17:20:29 IST" duration-ms="6896" status="FAIL">
+        </test-method> <!-- goToShoppingPage -->
+        <test-method signature="shoppingItem(java.util.HashMap)[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:48:58 IST" name="shoppingItem" data-provider="testData" finished-at="2025-10-05T01:49:18 IST" duration-ms="20006" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{password=Rohit@123, email=rbxxyx123@gmail.com, productName=ADIDAS ORIGINAL}]]>
+                <![CDATA[{country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANKYOU FOR THE ORDER., email=rbxxxx123@gmail.com}]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.ElementClickInterceptedException">
-            <message>
-              <![CDATA[element click intercepted: Element <button _ngcontent-xyx-c34="" class="btn w-10 rounded" style="float: right;">...</button> is not clickable at point (607, 443). Other element would receive the click: <div _ngcontent-xyx-c31="" class="ngx-spinner-overlay ng-tns-c31-1 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed;">...</div>
-  (Session info: chrome=138.0.7204.184)
-Build info: version: '4.25.0', revision: '8a8aea2337'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8c7cceba720b6a061dd9ef9062ad65be, clickElement {id=f.760955808E048184BEFB257C15B7F1C1.d.18FFDC0F2D9B0C549A93A551DA759A18.e.78}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56697}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56697/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on windows (8c7cceba720b6a061dd9ef9062ad65be)] -> xpath: //div[@class='card-body']/h5/b]] -> xpath: //button[@class='btn w-10 rounded']]
-Session ID: 8c7cceba720b6a061dd9ef9062ad65be]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button _ngcontent-xyx-c34="" class="btn w-10 rounded" style="float: right;">...</button> is not clickable at point (607, 443). Other element would receive the click: <div _ngcontent-xyx-c31="" class="ngx-spinner-overlay ng-tns-c31-1 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed;">...</div>
-  (Session info: chrome=138.0.7204.184)
-Build info: version: '4.25.0', revision: '8a8aea2337'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8c7cceba720b6a061dd9ef9062ad65be, clickElement {id=f.760955808E048184BEFB257C15B7F1C1.d.18FFDC0F2D9B0C549A93A551DA759A18.e.78}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56697}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56697/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on windows (8c7cceba720b6a061dd9ef9062ad65be)] -> xpath: //div[@class='card-body']/h5/b]] -> xpath: //button[@class='btn w-10 rounded']]
-Session ID: 8c7cceba720b6a061dd9ef9062ad65be
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-at selenium.pageObjects.ProductCatalogue.addToCart(ProductCatalogue.java:48)
-at testing.SeleniumTest.ShoppingCart(SeleniumTest.java:31)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- ShoppingCart -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testing.SeleniumTest@576f63f6]" started-at="2025-08-02T17:20:53 IST" name="tearDown" finished-at="2025-08-02T17:21:07 IST" duration-ms="14184" status="PASS">
+        </test-method> <!-- shoppingItem -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:49:18 IST" name="tearDown" finished-at="2025-10-05T01:49:19 IST" duration-ms="1110" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method signature="orderHistory()[pri:0, instance:testing.SeleniumTest@576f63f6]" started-at="2025-08-02T17:21:07 IST" name="orderHistory" finished-at="2025-08-02T17:21:07 IST" depends-on-methods="testing.SeleniumTest.ShoppingCart" duration-ms="0" status="SKIP">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method testing.SeleniumTest.orderHistory() on instance testing.SeleniumTest@576f63f6 depends on not successfully finished methods 
-[testing.SeleniumTest.ShoppingCart() on instance testing.SeleniumTest@576f63f6]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method testing.SeleniumTest.orderHistory() on instance testing.SeleniumTest@576f63f6 depends on not successfully finished methods 
-[testing.SeleniumTest.ShoppingCart() on instance testing.SeleniumTest@576f63f6]
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
+        <test-method is-config="true" signature="goToShoppingPage()[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:49:19 IST" name="goToShoppingPage" finished-at="2025-10-05T01:49:38 IST" duration-ms="18429" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- orderHistory -->
-      </class> <!-- testing.SeleniumTest -->
-    </test> <!-- Test2 -->
-    <test started-at="2025-08-02T17:18:13 IST" name="Test1" finished-at="2025-08-02T17:22:53 IST" duration-ms="279985">
-      <class name="testing.ErrorValidationsTest">
-        <test-method is-config="true" signature="launchApp()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:18:14 IST" name="launchApp" finished-at="2025-08-02T17:20:26 IST" duration-ms="132148" status="PASS">
+        </test-method> <!-- goToShoppingPage -->
+        <test-method signature="shoppingItem(java.util.HashMap)[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:49:38 IST" name="shoppingItem" data-provider="testData" finished-at="2025-10-05T01:49:57 IST" duration-ms="19495" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYOU FOR THE ORDER., email=rbxxxx123@gmail.com}]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchApp -->
-        <test-method signature="loginErrorValidations()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:20:26 IST" name="loginErrorValidations" finished-at="2025-08-02T17:20:27 IST" duration-ms="1647" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginErrorValidations -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:20:27 IST" name="tearDown" finished-at="2025-08-02T17:20:51 IST" duration-ms="23766" status="PASS">
+        </test-method> <!-- shoppingItem -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.EndToEndTest@376a312c]" started-at="2025-10-05T01:49:57 IST" name="tearDown" finished-at="2025-10-05T01:50:01 IST" duration-ms="3905" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="launchApp()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:20:51 IST" name="launchApp" finished-at="2025-08-02T17:21:31 IST" duration-ms="39857" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- launchApp -->
-        <test-method signature="productValidations()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:21:31 IST" name="productValidations" finished-at="2025-08-02T17:22:01 IST" duration-ms="30219" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at testing.ErrorValidationsTest.productValidations(ErrorValidationsTest.java:36)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productValidations -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testing.ErrorValidationsTest@6caf0677]" started-at="2025-08-02T17:22:16 IST" name="tearDown" finished-at="2025-08-02T17:22:53 IST" duration-ms="37603" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testing.ErrorValidationsTest -->
-    </test> <!-- Test1 -->
-  </suite> <!-- Suite -->
+      </class> <!-- test.EndToEndTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>

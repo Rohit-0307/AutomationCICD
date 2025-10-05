@@ -3,14 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testing.ErrorValidationsTest">
+      <class name="test.EndToEndTest">
         <methods>
-          <include name="productValidations"/>
-          <include name="loginErrorValidations"/>
           <include name="tearDown"/>
-          <include name="launchApp"/>
+          <include name="goToShoppingPage"/>
+          <include name="shoppingItem"/>
         </methods>
-      </class> <!-- testing.ErrorValidationsTest -->
+      </class> <!-- test.EndToEndTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

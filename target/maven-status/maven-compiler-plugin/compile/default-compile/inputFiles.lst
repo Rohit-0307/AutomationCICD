@@ -1,7 +1,9 @@
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\abstractComponents\AbstractComponents.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\pageObjects\Cart.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\pageObjects\Checkout.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\pageObjects\LandingPage.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\pageObjects\Order.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\pageObjects\ProductCatalogue.java
-C:\Selenium\SeleniumFrameworkDesign\src\main\java\selenium\resources\ExtentReporterNg.java
+C:\Selenium\seleniumPrac2\src\main\java\base\BasePage.java
+C:\Selenium\seleniumPrac2\src\main\java\base\WebDriverInstance.java
+C:\Selenium\seleniumPrac2\src\main\java\pageObjects\CheckoutPage.java
+C:\Selenium\seleniumPrac2\src\main\java\pageObjects\LoginPage.java
+C:\Selenium\seleniumPrac2\src\main\java\pageObjects\OrdersPage.java
+C:\Selenium\seleniumPrac2\src\main\java\pageObjects\PaymentPage.java
+C:\Selenium\seleniumPrac2\src\main\java\utils\ExtentReport.java
+C:\Selenium\seleniumPrac2\src\main\java\utils\Listener.java
+C:\Selenium\seleniumPrac2\src\main\java\utils\ResuableMethods.java

@@ -1,7 +1,9 @@
-selenium\pageObjects\LandingPage.class
-selenium\pageObjects\Cart.class
-selenium\abstractComponents\AbstractComponents.class
-selenium\pageObjects\Checkout.class
-selenium\pageObjects\ProductCatalogue.class
-selenium\pageObjects\Order.class
-selenium\resources\ExtentReporterNg.class
+base\BasePage.class
+utils\ResuableMethods.class
+utils\ExtentReport.class
+pageObjects\LoginPage.class
+pageObjects\OrdersPage.class
+pageObjects\PaymentPage.class
+base\WebDriverInstance.class
+pageObjects\CheckoutPage.class
+utils\Listener.class

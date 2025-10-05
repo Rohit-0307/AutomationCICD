@@ -50,17 +50,17 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
-                    <span>C:\Selenium\SeleniumFrameworkDesign\testSuites\ErrorValidations.xml</span>
+                    <span>C:\Selenium\seleniumPrac2\test-suites\testng.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-Suite" class="navigator-link ">
-                    <span class="test-stats">2 tests</span>
+                    <span class="test-stats">1 test</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
                   <a href="#" panel-name="group-Suite" class="navigator-link ">
-                    <span>1 group</span>
+                    <span>0 groups</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">2 methods,   2 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +103,12 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="testing.ErrorValidationsTest" class="method navigator-link" hash-for-method="loginErrorValidations">loginErrorValidations</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="test.EndToEndTest" class="method navigator-link" hash-for-method="shoppingItem({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANK...)">shoppingItem({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANK...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="test.EndToEndTest" class="method navigator-link" hash-for-method="shoppingItem({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYO...)">shoppingItem({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYO...)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Suite -->
@@ -121,14 +126,23 @@
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">testing.ErrorValidationsTest</span>
+              <span class="class-name">test.EndToEndTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="loginErrorValidations">
-                  </a> <!-- loginErrorValidations -->
-                  <span class="method-name">loginErrorValidations</span>
+                  <a name="shoppingItem({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANK...)">
+                  </a> <!-- shoppingItem({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANK...) -->
+                  <span class="method-name">shoppingItem</span>
+                  <span class="parameters">({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANKYOU FOR THE ORDER., email=rbxxxx123@gmail.com})</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shoppingItem({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYO...)">
+                  </a> <!-- shoppingItem({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYO...) -->
+                  <span class="method-name">shoppingItem</span>
+                  <span class="parameters">({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYOU FOR THE ORDER., email=rbxxxx123@gmail.com})</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -136,33 +150,18 @@
         </div> <!-- panel Suite -->
         <div panel-name="test-xml-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Selenium\SeleniumFrameworkDesign\testSuites\ErrorValidations.xml</span>
+            <span class="header-content">C:\Selenium\seleniumPrac2\test-suites\testng.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite parallel=&quot;tests&quot; name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
-  &lt;groups&gt;
-    &lt;run&gt;
-      &lt;include name=&quot;ErrorHandling&quot;/&gt;
-    &lt;/run&gt;
-  &lt;/groups&gt;
-  &lt;groups&gt;
-    &lt;run&gt;
-      &lt;include name=&quot;ErrorHandling&quot;/&gt;
-    &lt;/run&gt;
-  &lt;/groups&gt;
-  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Test1&quot; verbose=&quot;0&quot;&gt;
+&lt;suite parallel=&quot;methods&quot; name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; parallel=&quot;methods&quot; name=&quot;Test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;testing.ErrorValidationsTest&quot;/&gt;
+      &lt;class name=&quot;test.EndToEndTest&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test1 --&gt;
-  &lt;test thread-count=&quot;5&quot; parallel=&quot;tests&quot; name=&quot;Test2&quot; verbose=&quot;0&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;testing.SeleniumTest&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test2 --&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -174,10 +173,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test1 (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test2 (1 class)</span>
+                <span class="test-name">Test (1 class)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -187,14 +183,6 @@
             <span class="header-content">Groups for Suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
-            <div class="test-group">
-              <span class="test-group-name">ErrorHandling</span>
-              <br/>
-              <div class="method-in-group">
-                <span class="method-in-group-name">loginErrorValidations</span>
-                <br/>
-              </div> <!-- method-in-group -->
-            </div> <!-- test-group -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="times-Suite" class="panel">
@@ -211,16 +199,20 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'loginErrorValidations')
-data.setCell(0, 2, 'testing.ErrorValidationsTest')
-data.setCell(0, 3, 5749);
+data.setCell(0, 1, 'shoppingItem')
+data.setCell(0, 2, 'test.EndToEndTest')
+data.setCell(0, 3, 22183);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'shoppingItem')
+data.setCell(1, 2, 'test.EndToEndTest')
+data.setCell(1, 3, 22180);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <span class="suite-total-time">Total running time: 44 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -235,25 +227,9 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">3 ignored methods</span>
+            <span class="header-content">0 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">testing.SeleniumTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">orderHistory</span>
-                <br/>
-                <span class="ignored-method-name">ShoppingCart</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">testing.ErrorValidationsTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">productValidations</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Suite" class="panel">
@@ -262,18 +238,30 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">testing.ErrorValidationsTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">test.EndToEndTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
-                <span class="method-name">launchApp</span>
+                <span class="method-name">goToShoppingPage</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">loginErrorValidations</span>
-                <span class="method-start">83528 ms</span>
+                <span class="method-name">shoppingItem({country=ind, password=Rohit@123, itemName=ADIDAS ORIGINAL, coupon=rahulshettyacademy, message=THANK...)</span>
+                <span class="method-start">92978 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">89285 ms</span>
+                <span class="method-start">115173 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">goToShoppingPage</span>
+                <span class="method-start">116049 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shoppingItem({country=ind, password=Rohit@123, itemName=iphone 13 pro, coupon=rahulshettyacademy, message=THANKYO...)</span>
+                <span class="method-start">134584 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">156767 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

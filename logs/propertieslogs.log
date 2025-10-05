@@ -1,0 +1,21 @@
+[WARN ] 2025-10-05 01:19:39.948 [main] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 01:19:44.960 [main] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 01:19:47.605 [main] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 01:21:31.050 [main] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 01:21:36.071 [main] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 01:21:37.926 [main] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 01:45:31.513 [main] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 01:45:36.533 [main] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 01:45:39.336 [main] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 01:48:59.369 [main] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 01:49:04.380 [main] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 01:49:06.983 [main] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 01:49:38.670 [main] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 01:49:43.682 [main] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 01:49:45.745 [main] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 22:30:53.719 [TestNG-test-Test-1] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 22:30:58.753 [TestNG-test-Test-1] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 22:31:01.492 [TestNG-test-Test-1] EndToEndTest - Checkout Page is a bit slow
+[WARN ] 2025-10-05 22:31:34.770 [TestNG-test-Test-1] EndToEndTest - This page takes sometime to load
+[INFO ] 2025-10-05 22:31:39.773 [TestNG-test-Test-1] EndToEndTest - Add the selected Item
+[WARN ] 2025-10-05 22:31:43.953 [TestNG-test-Test-1] EndToEndTest - Checkout Page is a bit slow
